@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <rect width="400" height="300" rx="20" ry="20" fill="#dff9fb" />
+  <ellipse cx="200" cy="170" rx="140" ry="60" fill="#81ecec" />
+  <circle cx="150" cy="150" r="20" fill="#00b894" />
+  <circle cx="245" cy="160" r="18" fill="#00b894" />
+  <circle cx="210" cy="190" r="18" fill="#00b894" />
+  <circle cx="170" cy="195" r="16" fill="#55efc4" />
+  <text x="200" y="280" font-family="Arial, sans-serif" font-size="28" fill="#333" text-anchor="middle">Salad</text>
+</svg>

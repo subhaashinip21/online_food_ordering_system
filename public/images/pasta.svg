@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <rect width="400" height="300" rx="20" ry="20" fill="#dfe6e9" />
+  <rect x="60" y="90" width="280" height="120" rx="20" ry="20" fill="#ffbe76" />
+  <path d="M90 120 C140 80 260 80 310 120" fill="none" stroke="#ff8c42" stroke-width="18" stroke-linecap="round" />
+  <path d="M90 150 C140 110 260 110 310 150" fill="none" stroke="#ff8c42" stroke-width="18" stroke-linecap="round" />
+  <path d="M90 180 C140 140 260 140 310 180" fill="none" stroke="#ff8c42" stroke-width="18" stroke-linecap="round" />
+  <text x="200" y="280" font-family="Arial, sans-serif" font-size="28" fill="#333" text-anchor="middle">Pasta</text>
+</svg>

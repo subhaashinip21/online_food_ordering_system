@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <rect width="400" height="300" rx="20" ry="20" fill="#ffe6e6" />
+  <path d="M70 170 C110 120 290 120 330 170 L330 210 C290 250 110 250 70 210 Z" fill="#f6e58d" />
+  <path d="M90 170 C130 160 150 140 180 150 C210 160 230 140 260 150 C290 160 310 170 330 170" fill="#ff6b81" />
+  <circle cx="130" cy="190" r="12" fill="#6ab04c" />
+  <circle cx="210" cy="175" r="12" fill="#6ab04c" />
+  <circle cx="260" cy="190" r="12" fill="#6ab04c" />
+  <text x="200" y="280" font-family="Arial, sans-serif" font-size="28" fill="#333" text-anchor="middle">Tacos</text>
+</svg>

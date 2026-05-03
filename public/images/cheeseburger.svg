@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <rect width="400" height="300" rx="20" ry="20" fill="#f8dc80" />
+  <rect x="40" y="90" width="320" height="120" rx="20" ry="20" fill="#f6b93b" />
+  <rect x="45" y="100" width="310" height="40" rx="20" ry="20" fill="#ffdd59" />
+  <rect x="45" y="170" width="310" height="40" rx="20" ry="20" fill="#6ab04c" />
+  <circle cx="130" cy="200" r="20" fill="#eb4d4b" />
+  <circle cx="250" cy="200" r="20" fill="#eb4d4b" />
+  <text x="200" y="270" font-family="Arial, sans-serif" font-size="28" fill="#333" text-anchor="middle">Cheeseburger</text>
+</svg>

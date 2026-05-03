@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <rect width="400" height="300" rx="20" ry="20" fill="#ffeaa7" />
+  <circle cx="200" cy="150" r="120" fill="#ff7675" />
+  <circle cx="200" cy="150" r="90" fill="#fdcb6e" />
+  <circle cx="200" cy="150" r="12" fill="#2d3436" />
+  <path d="M200 30 L220 120 L310 120 Z" fill="#d63031" opacity="0.9" />
+  <path d="M200 270 L180 180 L90 180 Z" fill="#d63031" opacity="0.9" />
+  <text x="200" y="280" font-family="Arial, sans-serif" font-size="28" fill="#333" text-anchor="middle">Pizza</text>
+</svg>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Cart - FoodieDash</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <a href="/" class="logo">🍔 FoodieDash</a>
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="/cart.html">Cart</a>
+            <a href="/login.html">Login</a>
+            <a href="/register.html">Register</a>
+        </div>
+    </nav>
+
+    <div id="message-container"></div>
+
+    <div class="container">
+        <h1>Your Shopping Cart</h1>
+        <div id="cart-container">
+            <!-- Cart items will be loaded here -->
+        </div>
+        <div class="cart-summary" id="cart-summary">
+            <h3>Order Summary</h3>
+            <p><strong>Total:</strong> <span id="cart-total">₹0.00</span></p>
+            
+            <div class="address-section">
+                <label for="delivery-address"><strong>Delivery Address:</strong></label>
+                <textarea id="delivery-address" placeholder="Enter your complete delivery address" rows="4" class="address-input" required></textarea>
+            </div>
+            
+            <button class="btn btn-success" onclick="placeOrder()">Place Order</button>
+            <a href="/" class="btn btn-secondary">Continue Shopping</a>
+        </div>
+    </div>
+
+    <script src="/script.js"></script>
+</body>
+</html>

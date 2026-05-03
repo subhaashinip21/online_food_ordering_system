@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <rect width="400" height="300" rx="20" ry="20" fill="#dfe6e9" />
+  <rect x="120" y="110" width="160" height="80" rx="20" ry="20" fill="#ffffff" />
+  <rect x="145" y="125" width="110" height="50" rx="15" ry="15" fill="#e17055" />
+  <path d="M130 110 Q200 40 270 110" fill="none" stroke="#2d3436" stroke-width="12" />
+  <text x="200" y="280" font-family="Arial, sans-serif" font-size="28" fill="#333" text-anchor="middle">Sushi</text>
+</svg>
